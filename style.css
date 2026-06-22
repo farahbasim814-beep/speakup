@@ -1,0 +1,120 @@
+/* تنسيق عام للموقع */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+    color: #fff;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    text-align: center;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+    max-width: 600px;
+    width: 90%;
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    color: #e0e0e0;
+    margin-bottom: 30px;
+}
+
+/* شبكة الأرقام الـ 50 */
+#grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(60px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+#grid-container button {
+    background: #ffffff20;
+    border: 2px solid #ffffff40;
+    color: white;
+    padding: 15px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#grid-container button:hover {
+    background: #fff;
+    color: #1e3c72;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(255, 255, 255, 0.4);
+}
+
+/* صندوق التحدي والموضوع */
+#challenge-box {
+    background: rgba(0, 0, 0, 0.4);
+    padding: 30px;
+    border-radius: 15px;
+    margin-top: 20px;
+    border: 1px solid #ffffff20;
+}
+
+#challenge-box.hidden {
+    display: none;
+}
+
+#topic-title {
+    font-size: 2rem;
+    color: #00ffcc;
+    margin-bottom: 20px;
+}
+
+#timer {
+    font-size: 4rem;
+    font-weight: bold;
+    font-family: monospace;
+    margin-bottom: 25px;
+    color: #ff3366;
+    text-shadow: 0 0 10px rgba(255, 51, 102, 0.5);
+}
+
+/* أزرار التحكم */
+#start-btn, #back-btn {
+    font-size: 1.1rem;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.2s;
+    margin: 5px;
+}
+
+#start-btn {
+    background: #00ffcc;
+    color: #111;
+}
+
+#start-btn:hover {
+    background: #00ccaa;
+    box-shadow: 0 0 15px rgba(0, 255, 204, 0.6);
+}
+
+#back-btn {
+    background: #555;
+    color: white;
+}
+
+#back-btn:hover {
+    background: #444;
+}
